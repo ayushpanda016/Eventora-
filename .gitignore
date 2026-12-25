@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables (passwords, keys)
+.env
+.env.*
+!.env.example
+
+# Build folders
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+
+# OS aur editor files
+.DS_Store
+Thumbs.db
+.vscode/
