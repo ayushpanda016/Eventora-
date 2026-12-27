@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const {registerUser, loginUser, verifyOtp} = require("../controllers/authController.js ")
+const {registerUser, loginUser, verifyOtp} = require("../controller/authController.js")
 
 router.post("/register", registerUser);
 router.post("/login", loginUser);

@@ -28,7 +28,7 @@ const userSchema = new mongoose.Schema(
       enum: ["user", "organizer", "admin"],
       default: "user",
     },
-    isVerify : {
+    isVerified : {
         type: Boolean,
         default: false
 
@@ -37,3 +37,5 @@ const userSchema = new mongoose.Schema(
   },
   { timestamps: true } // createdAt aur updatedAt apne aap
 );
+
+module.exports = mongoose.model("User", userSchema);

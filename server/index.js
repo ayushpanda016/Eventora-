@@ -12,6 +12,8 @@ app.use(express.json());
 
 //Routes
 app.use("/api/auth", authRoutes);
+app.use("/api/events",require("./routes/event.js"));
+app.use("/api/auth", require("./routes/booking.js"));
 
 
 //Connect to MongoDB
